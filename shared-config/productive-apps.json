@@ -1,0 +1,122 @@
+{
+  "productiveApps": [
+    {
+      "bundleId": "com.apple.Safari",
+      "appName": "Safari",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.apple.MobileSMS",
+      "appName": "Messages",
+      "category": "Communication"
+    },
+    {
+      "bundleId": "com.apple.mobilemail",
+      "appName": "Mail",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.apple.mobilenotes",
+      "appName": "Notes",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.apple.mobilecal",
+      "appName": "Calendar",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.apple.mobilephone",
+      "appName": "Phone",
+      "category": "Communication"
+    },
+    {
+      "bundleId": "com.apple.mobiletimer",
+      "appName": "Clock",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.apple.reminders",
+      "appName": "Reminders",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.apple.mobilemeetings",
+      "appName": "FaceTime",
+      "category": "Communication"
+    },
+    {
+      "bundleId": "com.microsoft.Office.Outlook",
+      "appName": "Outlook",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.google.Gmail",
+      "appName": "Gmail",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.tinyspeck.slackmacgap",
+      "appName": "Slack",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.microsoft.Office.Word",
+      "appName": "Microsoft Word",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.microsoft.Office.Excel",
+      "appName": "Microsoft Excel",
+      "category": "Productivity"
+    },
+    {
+      "bundleId": "com.readdle.PDFExpert",
+      "appName": "PDF Expert",
+      "category": "Productivity"
+    }
+  ],
+  "unproductiveApps": [
+    {
+      "bundleId": "com.burbn.instagram",
+      "appName": "Instagram",
+      "category": "Social Media"
+    },
+    {
+      "bundleId": "com.atebits.Tweetie2",
+      "appName": "Twitter",
+      "category": "Social Media"
+    },
+    {
+      "bundleId": "com.google.ios.youtube",
+      "appName": "YouTube",
+      "category": "Entertainment"
+    },
+    {
+      "bundleId": "com.facebook.Facebook",
+      "appName": "Facebook",
+      "category": "Social Media"
+    },
+    {
+      "bundleId": "com.snapchat.snapchat",
+      "appName": "Snapchat",
+      "category": "Social Media"
+    },
+    {
+      "bundleId": "com.netflix.Netflix",
+      "appName": "Netflix",
+      "category": "Entertainment"
+    },
+    {
+      "bundleId": "com.spotify.client",
+      "appName": "Spotify",
+      "category": "Entertainment"
+    },
+    {
+      "bundleId": "com.tiktok.ios",
+      "appName": "TikTok",
+      "category": "Social Media"
+    }
+  ]
+}
+
